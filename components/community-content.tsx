@@ -27,54 +27,54 @@ import {
 const posts = [
   {
     id: 1,
-    author: "Peter Novak",
+    author: "Peter Novák",
     initials: "PN",
     time: "Pred 2 hodinami",
     type: "workout" as const,
-    content: "Dnesny Push Day bol brutalne narocny! Novy osobny rekord na bench press - 90kg x 5. Cesta hore pokracuje!",
+    content: "Dnešný Push Day bol brutálne náročný! Nový osobný rekord na bench press - 90kg x 5. Cesta hore pokračuje!",
     details: "Push Day: Bench Press 90kg x5, Overhead Press 55kg x8, Incline DB Press 30kg x10",
     likes: 24,
     comments: [
-      { author: "Jana K.", initials: "JK", text: "Super vykon! Gratulacia k novemu rekordu." },
-      { author: "Tomas H.", initials: "TH", text: "Pecka! Skus este pause reps na bench, pomohlo mi to." },
+      { author: "Jana K.", initials: "JK", text: "Super výkon! Gratulácia k novému rekordu." },
+      { author: "Tomáš H.", initials: "TH", text: "Pecka! Skús ešte pause reps na bench, pomohlo mi to." },
     ],
   },
   {
     id: 2,
-    author: "Eva Horvathova",
+    author: "Eva Horváthová",
     initials: "EH",
     time: "Pred 5 hodinami",
     type: "recipe" as const,
-    content: "Dnes som vyskusala novy recept na proteinove palacinky a su fantastické! Zdielam recept pre vsetkych.",
-    details: "2 vajcia, 50g ovsena muka, 25g proteinovy prasok, 100ml mlieko. Pridat jahody a med.",
+    content: "Dnes som vyskúšala nový recept na proteínové palacinky a sú fantastické! Zdieľam recept pre všetkých.",
+    details: "2 vajcia, 50g ovsená múka, 25g proteínový prášok, 100ml mlieko. Pridať jahody a med.",
     likes: 42,
     comments: [
-      { author: "Marek K.", initials: "MK", text: "Vyzera super! Idem vyskusat." },
+      { author: "Marek K.", initials: "MK", text: "Vyzerá super! Idem vyskúšať." },
     ],
   },
   {
     id: 3,
-    author: "Marek Kovac",
+    author: "Marek Kováč",
     initials: "MK",
-    time: "Pred 1 dnom",
+    time: "Pred 1 dňom",
     type: "workout" as const,
-    content: "Leg Day hotovy. 12ty den v serii treningov, cítim sa skvelo. Squat ide hore a hore!",
+    content: "Leg Day hotový. 12ty deň v sérii tréningov, cítim sa skvelé. Squat ide hore a hore!",
     details: "Leg Day: Squat 100kg x6, Leg Press 160kg x10, Romanian DL 80kg x8, Leg Curl 45kg x12",
     likes: 18,
     comments: [
-      { author: "Peter N.", initials: "PN", text: "12 dni v kuse? Legenda!" },
-      { author: "Eva H.", initials: "EH", text: "Tak to je motivacia. Ja mam zatial 5 dni." },
-      { author: "Adam B.", initials: "AB", text: "Squat 100kg je super ciel! Pokracuj." },
+      { author: "Peter N.", initials: "PN", text: "12 dní v kuse? Legenda!" },
+      { author: "Eva H.", initials: "EH", text: "Tak to je motivácia. Ja mám zatiaľ 5 dní." },
+      { author: "Adam B.", initials: "AB", text: "Squat 100kg je super cieľ! Pokračuj." },
     ],
   },
   {
     id: 4,
-    author: "Jana Kovacova",
+    author: "Jana Kováčová",
     initials: "JK",
-    time: "Pred 1 dnom",
+    time: "Pred 1 dňom",
     type: "recipe" as const,
-    content: "Moj oblubeny post-workout snack: Grecky jogurt s orechmi a troskou medu. Jednoduche a plne bielkovin!",
-    details: "200g grecky jogurt, 30g vlasske orechy, 1 caj. lyzica medu. 280 kcal, 22g bielkovin.",
+    content: "Môj obľúbený post-workout snack: Grécky jogurt s orechmi a troškou medu. Jednoduché a plné bielkovín!",
+    details: "200g grécky jogurt, 30g vlašské orechy, 1 čaj. lyžica medu. 280 kcal, 22g bielkovín.",
     likes: 31,
     comments: [],
   },
@@ -110,19 +110,19 @@ export function CommunityContent() {
             Komunita
           </h1>
           <p className="text-muted-foreground">
-            Zdielaj, motivuj a sleduj ostatnych.
+            Zdieľaj, motivuj a sleduj ostatných.
           </p>
         </div>
         <Button className="gap-2">
           <Plus className="h-4 w-4" />
-          Novy prispevok
+          Nový príspevok
         </Button>
       </div>
 
       <Tabs defaultValue="vsetko" className="flex flex-col gap-4">
         <TabsList className="w-fit">
-          <TabsTrigger value="vsetko">Vsetko</TabsTrigger>
-          <TabsTrigger value="treningy">Treningy</TabsTrigger>
+          <TabsTrigger value="vsetko">Všetko</TabsTrigger>
+          <TabsTrigger value="treningy">Tréningy</TabsTrigger>
           <TabsTrigger value="recepty">Recepty</TabsTrigger>
         </TabsList>
 
@@ -156,7 +156,7 @@ export function CommunityContent() {
                             ) : (
                               <UtensilsCrossed className="mr-1 h-3 w-3" />
                             )}
-                            {post.type === "workout" ? "Trening" : "Recept"}
+                            {post.type === "workout" ? "Tréning" : "Recept"}
                           </Badge>
                         </div>
                         <p className="text-xs text-muted-foreground">
@@ -169,13 +169,13 @@ export function CommunityContent() {
                         <DropdownMenuTrigger asChild>
                           <Button variant="ghost" size="icon" className="h-8 w-8">
                             <MoreHorizontal className="h-4 w-4" />
-                            <span className="sr-only">Moznosti</span>
+                            <span className="sr-only">Možnosti</span>
                           </Button>
                         </DropdownMenuTrigger>
                         <DropdownMenuContent align="end">
-                          <DropdownMenuItem>Upravit prispevok</DropdownMenuItem>
+                          <DropdownMenuItem>Upraviť príspevok</DropdownMenuItem>
                           <DropdownMenuItem className="text-destructive">
-                            Vymazat prispevok
+                            Vymazať príspevok
                           </DropdownMenuItem>
                         </DropdownMenuContent>
                       </DropdownMenu>
@@ -217,7 +217,7 @@ export function CommunityContent() {
                       </Button>
                       <Button variant="ghost" size="sm" className="gap-1.5 text-xs">
                         <Share2 className="h-4 w-4" />
-                        Zdielat
+                        Zdieľať
                       </Button>
                     </div>
 
@@ -241,12 +241,12 @@ export function CommunityContent() {
                         ))}
                         <div className="flex items-center gap-2">
                           <Input
-                            placeholder="Napisat komentar..."
+                            placeholder="Napísať komentár..."
                             className="text-xs"
                           />
                           <Button size="icon" className="h-9 w-9 shrink-0">
                             <Send className="h-4 w-4" />
-                            <span className="sr-only">Odoslat</span>
+                            <span className="sr-only">Odoslať</span>
                           </Button>
                         </div>
                       </div>

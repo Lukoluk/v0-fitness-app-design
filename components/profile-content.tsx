@@ -28,18 +28,18 @@ import { Separator } from "@/components/ui/separator"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 
 const achievements = [
-  { name: "Prvy trening", icon: Dumbbell, earned: true },
-  { name: "7-dnova seria", icon: Flame, earned: true },
-  { name: "30 treningov", icon: Trophy, earned: true },
+  { name: "Prvý tréning", icon: Dumbbell, earned: true },
+  { name: "7-dňová séria", icon: Flame, earned: true },
+  { name: "30 tréningov", icon: Trophy, earned: true },
   { name: "Benchpress 100kg", icon: TrendingUp, earned: false },
-  { name: "100 treningov", icon: Target, earned: false },
+  { name: "100 tréningov", icon: Target, earned: false },
 ]
 
 const stats = [
-  { label: "Celkom treningov", value: "47" },
-  { label: "Najdlhsia seria", value: "12 dni" },
-  { label: "Priemerne kcal/den", value: "2,150" },
-  { label: "Zdielane prispevky", value: "8" },
+  { label: "Celkom tréningov", value: "47" },
+  { label: "Najdlhšia séria", value: "12 dní" },
+  { label: "Priemerne kcal/deň", value: "2,150" },
+  { label: "Zdieľané príspevky", value: "8" },
 ]
 
 export function ProfileContent() {
@@ -50,7 +50,7 @@ export function ProfileContent() {
           Profil
         </h1>
         <p className="text-muted-foreground">
-          Uprav si profil a sleduj svoje uspechy.
+          Uprav si profil a sleduj svoje úspechy.
         </p>
       </div>
 
@@ -71,10 +71,10 @@ export function ProfileContent() {
                 marek.kovac@email.com
               </p>
               <div className="mt-2 flex flex-wrap items-center justify-center gap-2 sm:justify-start">
-                <Badge>Pokrocily</Badge>
+                <Badge>Pokročilý</Badge>
                 <Badge variant="outline" className="gap-1">
                   <Calendar className="h-3 w-3" />
-                  Clenom od Jan 2025
+                  Členom od Jan 2025
                 </Badge>
               </div>
             </div>
@@ -97,8 +97,8 @@ export function ProfileContent() {
 
       <Tabs defaultValue="uprava" className="flex flex-col gap-4">
         <TabsList className="w-fit">
-          <TabsTrigger value="uprava">Uprava profilu</TabsTrigger>
-          <TabsTrigger value="uspechy">Uspechy</TabsTrigger>
+          <TabsTrigger value="uprava">Úprava profilu</TabsTrigger>
+          <TabsTrigger value="uspechy">Úspechy</TabsTrigger>
         </TabsList>
 
         {/* Edit Profile */}
@@ -107,7 +107,7 @@ export function ProfileContent() {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-base">
                 <Edit className="h-5 w-5 text-primary" />
-                Osobne udaje
+                Osobné údaje
               </CardTitle>
             </CardHeader>
             <CardContent className="flex flex-col gap-5">
@@ -130,23 +130,23 @@ export function ProfileContent() {
 
               <div className="grid gap-4 sm:grid-cols-3">
                 <div className="flex flex-col gap-2">
-                  <Label htmlFor="weight">Aktualna vaha (kg)</Label>
+                  <Label htmlFor="weight">Aktuálna váha (kg)</Label>
                   <Input id="weight" type="number" defaultValue="78.5" />
                 </div>
                 <div className="flex flex-col gap-2">
-                  <Label htmlFor="height">Vyska (cm)</Label>
+                  <Label htmlFor="height">Výška (cm)</Label>
                   <Input id="height" type="number" defaultValue="182" />
                 </div>
                 <div className="flex flex-col gap-2">
-                  <Label htmlFor="type">Typ pouzivatela</Label>
+                  <Label htmlFor="type">Typ používateľa</Label>
                   <Select defaultValue="pokrocily">
                     <SelectTrigger id="type">
                       <SelectValue />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="zaciatocnik">Zaciatocnik</SelectItem>
-                      <SelectItem value="pokrocily">Pokrocily</SelectItem>
-                      <SelectItem value="socialny">Socialne orientovany</SelectItem>
+                      <SelectItem value="zaciatocnik">Začiatočník</SelectItem>
+                      <SelectItem value="pokrocily">Pokročilý</SelectItem>
+                      <SelectItem value="socialny">Sociálne orientovaný</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
@@ -156,7 +156,7 @@ export function ProfileContent() {
 
               <div className="grid gap-4 sm:grid-cols-2">
                 <div className="flex flex-col gap-2">
-                  <Label htmlFor="calorieTarget">Kaloricny ciel (kcal/den)</Label>
+                  <Label htmlFor="calorieTarget">Kalorický cieľ (kcal/deň)</Label>
                   <Input
                     id="calorieTarget"
                     type="number"
@@ -164,7 +164,7 @@ export function ProfileContent() {
                   />
                 </div>
                 <div className="flex flex-col gap-2">
-                  <Label htmlFor="proteinTarget">Ciel bielkovin (g/den)</Label>
+                  <Label htmlFor="proteinTarget">Cieľ bielkovín (g/deň)</Label>
                   <Input
                     id="proteinTarget"
                     type="number"
@@ -175,7 +175,7 @@ export function ProfileContent() {
 
               <Button className="self-start gap-2">
                 <User className="h-4 w-4" />
-                Ulozit zmeny
+                Uložiť zmeny
               </Button>
             </CardContent>
           </Card>
@@ -208,12 +208,12 @@ export function ProfileContent() {
                   <div>
                     <p className="font-medium">{a.name}</p>
                     <p className="text-xs text-muted-foreground">
-                      {a.earned ? "Ziskane" : "Neziskane"}
+                      {a.earned ? "Získané" : "Nezískané"}
                     </p>
                   </div>
                   {a.earned && (
                     <Badge className="ml-auto" variant="secondary">
-                      Splnene
+                      Splnené
                     </Badge>
                   )}
                 </CardContent>

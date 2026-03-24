@@ -44,23 +44,23 @@ import {
 } from "recharts"
 
 const muscleGroups = [
-  "Vsetko",
-  "Hrudnik",
-  "Chrbat",
+  "Všetko",
+  "Hrudník",
+  "Chrbát",
   "Nohy",
-  "Ramena",
+  "Ramená",
   "Ruky",
   "Brucho",
 ]
 
 const exercises = [
-  { name: "Bench Press", muscle: "Hrudnik", type: "Sila", lastWeight: "80 kg", lastReps: "8x3" },
-  { name: "Deadlift", muscle: "Chrbat", type: "Sila", lastWeight: "120 kg", lastReps: "5x3" },
+  { name: "Bench Press", muscle: "Hrudník", type: "Sila", lastWeight: "80 kg", lastReps: "8x3" },
+  { name: "Deadlift", muscle: "Chrbát", type: "Sila", lastWeight: "120 kg", lastReps: "5x3" },
   { name: "Squat", muscle: "Nohy", type: "Sila", lastWeight: "100 kg", lastReps: "6x4" },
-  { name: "Overhead Press", muscle: "Ramena", type: "Sila", lastWeight: "50 kg", lastReps: "8x3" },
-  { name: "Bicep Curl", muscle: "Ruky", type: "Izolacia", lastWeight: "15 kg", lastReps: "12x3" },
+  { name: "Overhead Press", muscle: "Ramená", type: "Sila", lastWeight: "50 kg", lastReps: "8x3" },
+  { name: "Bicep Curl", muscle: "Ruky", type: "Izolácia", lastWeight: "15 kg", lastReps: "12x3" },
   { name: "Tricep Dips", muscle: "Ruky", type: "Sila", lastWeight: "Bodyweight", lastReps: "10x3" },
-  { name: "Lat Pulldown", muscle: "Chrbat", type: "Sila", lastWeight: "60 kg", lastReps: "10x3" },
+  { name: "Lat Pulldown", muscle: "Chrbát", type: "Sila", lastWeight: "60 kg", lastReps: "10x3" },
   { name: "Leg Press", muscle: "Nohy", type: "Sila", lastWeight: "150 kg", lastReps: "10x4" },
   { name: "Plank", muscle: "Brucho", type: "Izometria", lastWeight: "-", lastReps: "60s x3" },
 ]
@@ -94,49 +94,49 @@ const beginnerSplits: BeginnerSplit[] = [
   {
     id: "full-body-light",
     name: "Full Body",
-    description: "Idealny pre zaciatocnikov s nizsou vahou. Zameriava sa na zakladne pohybove vzorce a budovanie sily.",
+    description: "Ideálny pre začiatočníkov s nižšou váhou. Zameriava sa na základné pohybové vzorce a budovanie sily.",
     weightCategory: "60-70",
-    level: "Zaciatocnik",
+    level: "Začiatočník",
     daysPerWeek: 3,
     totalExercises: 12,
     benefits: [
-      "Rovnomerne zatazenie celeho tela",
-      "Dostatok casu na regeneraciu",
-      "Jednoduche cviky s vlastnou vahou",
-      "Budovanie zakladnej sily",
+      "Rovnomerné zaťaženie celého tela",
+      "Dostatok času na regeneráciu",
+      "Jednoduché cviky s vlastnou váhou",
+      "Budovanie základnej sily",
     ],
     schedule: [
       {
         day: "Pondelok",
         focus: "Full Body A",
-        muscleGroups: ["Hrudnik", "Chrbat", "Nohy", "Brucho"],
+        muscleGroups: ["Hrudník", "Chrbát", "Nohy", "Brucho"],
         exercises: [
           { name: "Kliky", sets: "3", reps: "8-12" },
-          { name: "Drepy s vlastnou vahou", sets: "3", reps: "12-15" },
-          { name: "Pretiahnutia (Lat Pulldown)", sets: "3", reps: "10-12" },
+          { name: "Drepy s vlastnou váhou", sets: "3", reps: "12-15" },
+          { name: "Preťahovanie (Lat Pulldown)", sets: "3", reps: "10-12" },
           { name: "Plank", sets: "3", reps: "30s" },
         ],
       },
       {
         day: "Streda",
         focus: "Full Body B",
-        muscleGroups: ["Ramena", "Nohy", "Chrbat", "Ruky"],
+        muscleGroups: ["Ramená", "Nohy", "Chrbát", "Ruky"],
         exercises: [
-          { name: "Tlaky s cinkami", sets: "3", reps: "10-12" },
-          { name: "Vypady", sets: "3", reps: "10/noha" },
-          { name: "Veslovanie s cinkou", sets: "3", reps: "10-12" },
-          { name: "Bicepsove zdvihy", sets: "2", reps: "12-15" },
+          { name: "Tlaky s činkami", sets: "3", reps: "10-12" },
+          { name: "Výpady", sets: "3", reps: "10/noha" },
+          { name: "Veslovanie s činkou", sets: "3", reps: "10-12" },
+          { name: "Bicepsové zdvihy", sets: "2", reps: "12-15" },
         ],
       },
       {
         day: "Piatok",
         focus: "Full Body C",
-        muscleGroups: ["Hrudnik", "Nohy", "Brucho", "Ruky"],
+        muscleGroups: ["Hrudník", "Nohy", "Brucho", "Ruky"],
         exercises: [
-          { name: "Bench Press (lahka vaha)", sets: "3", reps: "10-12" },
+          { name: "Bench Press (ľahká váha)", sets: "3", reps: "10-12" },
           { name: "Leg Press", sets: "3", reps: "12-15" },
-          { name: "Tricepsove kliky", sets: "3", reps: "8-12" },
-          { name: "Zdvihy nohy v lahu", sets: "3", reps: "15" },
+          { name: "Tricepsové kliky", sets: "3", reps: "8-12" },
+          { name: "Zdvihy nôh v ľahu", sets: "3", reps: "15" },
         ],
       },
     ],
@@ -144,57 +144,57 @@ const beginnerSplits: BeginnerSplit[] = [
   {
     id: "upper-lower",
     name: "Upper / Lower",
-    description: "Vhodny pre strednu vahovu kategoriu. Rozdeluje trening na hornu a dolnu cast tela s vyssou intenzitou.",
+    description: "Vhodný pre strednú váhovú kategóriu. Rozdeľuje tréning na hornú a dolnú časť tela s vyššou intenzitou.",
     weightCategory: "70-85",
-    level: "Zaciatocnik - Stredne pokrocily",
+    level: "Začiatočník - Stredne pokročilý",
     daysPerWeek: 4,
     totalExercises: 16,
     benefits: [
-      "Vyssia frekvencia trenovania svalov",
-      "Lepsie rozdelenie objemu",
-      "Vhodne pre rychlejsiu progesiu",
-      "Flexibilnejsi rozvrh",
+      "Vyššia frekvencia trénovania svalov",
+      "Lepšie rozdelenie objemu",
+      "Vhodné pre rýchlejšiu progresiu",
+      "Flexibilnejší rozvrh",
     ],
     schedule: [
       {
         day: "Pondelok",
-        focus: "Horna cast A",
-        muscleGroups: ["Hrudnik", "Ramena", "Triceps"],
+        focus: "Horná časť A",
+        muscleGroups: ["Hrudník", "Ramená", "Triceps"],
         exercises: [
           { name: "Bench Press", sets: "4", reps: "8-10" },
-          { name: "Tlaky s cinkami", sets: "3", reps: "10-12" },
-          { name: "Rozpazky s cinkami", sets: "3", reps: "12-15" },
-          { name: "Tricepsove extenzie", sets: "3", reps: "12-15" },
+          { name: "Tlaky s činkami", sets: "3", reps: "10-12" },
+          { name: "Rozpažky s činkami", sets: "3", reps: "12-15" },
+          { name: "Tricepsové extenzie", sets: "3", reps: "12-15" },
         ],
       },
       {
         day: "Utorok",
-        focus: "Dolna cast A",
-        muscleGroups: ["Nohy", "Zadok", "Lytka"],
+        focus: "Dolná časť A",
+        muscleGroups: ["Nohy", "Zadok", "Lýtka"],
         exercises: [
-          { name: "Drepy s cinkou", sets: "4", reps: "8-10" },
-          { name: "Rumunsky mrtvy tah", sets: "3", reps: "10-12" },
+          { name: "Drepy s činkou", sets: "4", reps: "8-10" },
+          { name: "Rumunský mŕtvy ťah", sets: "3", reps: "10-12" },
           { name: "Leg Press", sets: "3", reps: "12-15" },
-          { name: "Zdvihy na lytka", sets: "3", reps: "15-20" },
+          { name: "Zdvihy na lýtka", sets: "3", reps: "15-20" },
         ],
       },
       {
-        day: "Stvrtok",
-        focus: "Horna cast B",
-        muscleGroups: ["Chrbat", "Biceps", "Zadne ramena"],
+        day: "Štvrtok",
+        focus: "Horná časť B",
+        muscleGroups: ["Chrbát", "Biceps", "Zadné ramená"],
         exercises: [
-          { name: "Pretiahnutia", sets: "4", reps: "8-10" },
-          { name: "Veslovanie s cinkou", sets: "3", reps: "10-12" },
+          { name: "Preťahovanie", sets: "4", reps: "8-10" },
+          { name: "Veslovanie s činkou", sets: "3", reps: "10-12" },
           { name: "Face Pulls", sets: "3", reps: "15" },
-          { name: "Bicepsove zdvihy", sets: "3", reps: "12-15" },
+          { name: "Bicepsové zdvihy", sets: "3", reps: "12-15" },
         ],
       },
       {
         day: "Piatok",
-        focus: "Dolna cast B",
+        focus: "Dolná časť B",
         muscleGroups: ["Nohy", "Brucho", "Zadok"],
         exercises: [
-          { name: "Vypady s cinkami", sets: "3", reps: "10/noha" },
+          { name: "Výpady s činkami", sets: "3", reps: "10/noha" },
           { name: "Leg Curl", sets: "3", reps: "12-15" },
           { name: "Hip Thrust", sets: "3", reps: "12-15" },
           { name: "Plank", sets: "3", reps: "45s" },
@@ -205,38 +205,38 @@ const beginnerSplits: BeginnerSplit[] = [
   {
     id: "ppl-core",
     name: "Push / Pull / Legs + Core",
-    description: "Pre vysiu vahovu kategoriu s vyssou silou. Klasicke PPL rozdelenie s dorazom na jadro tela.",
+    description: "Pre vyššiu váhovú kategóriu s vyššou silou. Klasické PPL rozdelenie s dôrazom na jadro tela.",
     weightCategory: "85+",
-    level: "Zaciatocnik - Pokrocily",
+    level: "Začiatočník - Pokročilý",
     daysPerWeek: 4,
     totalExercises: 20,
     benefits: [
-      "Efektivne rozdelenie svalovych skupin",
-      "Moznost progresie vo vahe",
-      "Vysoka intenzita treningov",
-      "Doraz na core stabilitu",
+      "Efektívne rozdelenie svalových skupín",
+      "Možnosť progresie vo váhe",
+      "Vysoká intenzita tréningov",
+      "Dôraz na core stabilitu",
     ],
     schedule: [
       {
         day: "Pondelok",
-        focus: "Push (Tlacenie)",
-        muscleGroups: ["Hrudnik", "Ramena", "Triceps"],
+        focus: "Push (Tlačenie)",
+        muscleGroups: ["Hrudník", "Ramená", "Triceps"],
         exercises: [
           { name: "Bench Press", sets: "4", reps: "6-8" },
-          { name: "Sikmý bench s cinkami", sets: "3", reps: "8-10" },
+          { name: "Šikmý bench s činkami", sets: "3", reps: "8-10" },
           { name: "Tlaky nad hlavu", sets: "3", reps: "8-10" },
-          { name: "Tricepsove extenzie", sets: "3", reps: "10-12" },
-          { name: "Bocne zdvihy", sets: "3", reps: "12-15" },
+          { name: "Tricepsové extenzie", sets: "3", reps: "10-12" },
+          { name: "Bočné zdvihy", sets: "3", reps: "12-15" },
         ],
       },
       {
         day: "Streda",
-        focus: "Pull (Tahy)",
-        muscleGroups: ["Chrbat", "Biceps", "Zadne ramena"],
+        focus: "Pull (Ťahy)",
+        muscleGroups: ["Chrbát", "Biceps", "Zadné ramená"],
         exercises: [
-          { name: "Mrtvy tah", sets: "4", reps: "5-6" },
-          { name: "Zhyby (alebo asistovane)", sets: "3", reps: "6-10" },
-          { name: "Veslovanie s cinkou", sets: "3", reps: "8-10" },
+          { name: "Mŕtvy ťah", sets: "4", reps: "5-6" },
+          { name: "Zhyby (alebo asistované)", sets: "3", reps: "6-10" },
+          { name: "Veslovanie s činkou", sets: "3", reps: "8-10" },
           { name: "Face Pulls", sets: "3", reps: "15" },
           { name: "Hammer Curls", sets: "3", reps: "10-12" },
         ],
@@ -244,19 +244,19 @@ const beginnerSplits: BeginnerSplit[] = [
       {
         day: "Piatok",
         focus: "Legs (Nohy)",
-        muscleGroups: ["Kvadriceps", "Hamstringy", "Lytka", "Zadok"],
+        muscleGroups: ["Kvadriceps", "Hamstringy", "Lýtka", "Zadok"],
         exercises: [
-          { name: "Drepy s velkou cinkou", sets: "4", reps: "6-8" },
+          { name: "Drepy s veľkou činkou", sets: "4", reps: "6-8" },
           { name: "Leg Press", sets: "3", reps: "10-12" },
-          { name: "Rumunsky mrtvy tah", sets: "3", reps: "10-12" },
+          { name: "Rumunský mŕtvy ťah", sets: "3", reps: "10-12" },
           { name: "Leg Curl", sets: "3", reps: "12-15" },
-          { name: "Zdvihy na lytka", sets: "4", reps: "15-20" },
+          { name: "Zdvihy na lýtka", sets: "4", reps: "15-20" },
         ],
       },
       {
         day: "Sobota",
         focus: "Core + Doplnky",
-        muscleGroups: ["Brucho", "Spodny chrbat", "Sikme svaly"],
+        muscleGroups: ["Brucho", "Spodný chrbát", "Šikmé svaly"],
         exercises: [
           { name: "Plank", sets: "3", reps: "60s" },
           { name: "Russian Twists", sets: "3", reps: "20" },
@@ -272,20 +272,20 @@ const beginnerSplits: BeginnerSplit[] = [
 const splits = [
   {
     name: "Push / Pull / Legs",
-    level: "Pokrocily",
-    days: "6x do tyzdna",
+    level: "Pokročilý",
+    days: "6x do týždňa",
     exercises: 18,
   },
   {
     name: "Upper / Lower",
-    level: "Stredne pokrocily",
-    days: "4x do tyzdna",
+    level: "Stredne pokročilý",
+    days: "4x do týždňa",
     exercises: 16,
   },
   {
     name: "Full Body",
-    level: "Zaciatocnik",
-    days: "3x do tyzdna",
+    level: "Začiatočník",
+    days: "3x do týždňa",
     exercises: 12,
   },
 ]
@@ -302,7 +302,7 @@ const progressData = [
 ]
 
 export function WorkoutsContent() {
-  const [selectedGroup, setSelectedGroup] = useState("Vsetko")
+  const [selectedGroup, setSelectedGroup] = useState("Všetko")
   const [search, setSearch] = useState("")
   const [selectedWeightCategory, setSelectedWeightCategory] = useState<string>("")
   const [selectedSplit, setSelectedSplit] = useState<BeginnerSplit | null>(null)
@@ -310,7 +310,7 @@ export function WorkoutsContent() {
 
   const filteredExercises = exercises.filter((e) => {
     const matchesGroup =
-      selectedGroup === "Vsetko" || e.muscle === selectedGroup
+      selectedGroup === "Všetko" || e.muscle === selectedGroup
     const matchesSearch = e.name.toLowerCase().includes(search.toLowerCase())
     return matchesGroup && matchesSearch
   })
@@ -329,22 +329,22 @@ export function WorkoutsContent() {
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <h1 className="text-2xl font-bold tracking-tight font-[family-name:var(--font-heading)] md:text-3xl">
-            Treningy
+            Tréningy
           </h1>
           <p className="text-muted-foreground">
-            Spravuj svoje cviky, plany a sleduj progres.
+            Spravuj svoje cviky, plány a sleduj progres.
           </p>
         </div>
         <Button className="gap-2">
           <Plus className="h-4 w-4" />
-          Novy trening
+          Nový tréning
         </Button>
       </div>
 
       <Tabs defaultValue="cviky" className="flex flex-col gap-4">
         <TabsList className="w-fit">
           <TabsTrigger value="cviky">Cviky</TabsTrigger>
-          <TabsTrigger value="plany">Treningove plany</TabsTrigger>
+          <TabsTrigger value="plany">Tréningové plány</TabsTrigger>
           <TabsTrigger value="progres">Progres</TabsTrigger>
         </TabsList>
 
@@ -354,7 +354,7 @@ export function WorkoutsContent() {
             <div className="relative flex-1">
               <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
               <Input
-                placeholder="Hladat cviky..."
+                placeholder="Hľadať cviky..."
                 className="pl-9"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
@@ -420,10 +420,10 @@ export function WorkoutsContent() {
                   </div>
                   <div>
                     <h3 className="font-semibold font-[family-name:var(--font-heading)]">
-                      Odporucane plany pre zaciatocnikov
+                      Odporúčané plány pre začiatočníkov
                     </h3>
                     <p className="text-sm text-muted-foreground">
-                      Vyber svoju vahovu kategoriu pre personalizovane odporucania
+                      Vyber svoju váhovú kategóriu pre personalizované odporúčania
                     </p>
                   </div>
                 </div>
@@ -432,10 +432,10 @@ export function WorkoutsContent() {
                   onValueChange={setSelectedWeightCategory}
                 >
                   <SelectTrigger className="w-full sm:w-48">
-                    <SelectValue placeholder="Vyber vahu" />
+                    <SelectValue placeholder="Vyber váhu" />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="all">Vsetky kategorie</SelectItem>
+                    <SelectItem value="all">Všetky kategórie</SelectItem>
                     {weightCategories.map((cat) => (
                       <SelectItem key={cat.id} value={cat.id}>
                         {cat.label}
@@ -453,7 +453,7 @@ export function WorkoutsContent() {
               <h3 className="font-semibold font-[family-name:var(--font-heading)]">
                 {selectedWeightCategory && selectedWeightCategory !== "all"
                   ? `Odporucane pre ${weightCategories.find((c) => c.id === selectedWeightCategory)?.label}`
-                  : "Vsetky treningove plany pre zaciatocnikov"}
+                  : "Všetky tréningové plány pre začiatočníkov"}
               </h3>
               {selectedWeightCategory && selectedWeightCategory !== "all" && (
                 <Button
@@ -461,7 +461,7 @@ export function WorkoutsContent() {
                   size="sm"
                   onClick={() => setSelectedWeightCategory("")}
                 >
-                  Zobrazit vsetky
+                  Zobraziť všetky
                 </Button>
               )}
             </div>
@@ -514,7 +514,7 @@ export function WorkoutsContent() {
           {/* General Plans Section */}
           <div className="flex flex-col gap-3">
             <h3 className="font-semibold font-[family-name:var(--font-heading)]">
-              Pokrocile plany
+              Pokročilé plány
             </h3>
             <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
               {splits.map((s) => (
@@ -555,7 +555,7 @@ export function WorkoutsContent() {
 
           <Button variant="outline" className="gap-2 self-start">
             <Plus className="h-4 w-4" />
-            Vytvorit vlastny plan
+            Vytvoriť vlastný plán
           </Button>
 
           {/* Split Detail Dialog */}
@@ -600,7 +600,7 @@ export function WorkoutsContent() {
                     {/* Benefits */}
                     <div className="rounded-lg bg-muted/50 p-4">
                       <h4 className="mb-2 font-semibold font-[family-name:var(--font-heading)]">
-                        Preco tento plan?
+                        Prečo tento plán?
                       </h4>
                       <ul className="grid gap-2 sm:grid-cols-2">
                         {selectedSplit.benefits.map((benefit, idx) => (
@@ -615,7 +615,7 @@ export function WorkoutsContent() {
                     {/* Schedule */}
                     <div className="flex flex-col gap-3">
                       <h4 className="font-semibold font-[family-name:var(--font-heading)]">
-                        Tyzdenny rozvrh
+                        Týždenný rozvrh
                       </h4>
                       {selectedSplit.schedule.map((day, idx) => (
                         <Card key={idx}>
@@ -662,7 +662,7 @@ export function WorkoutsContent() {
 
                     <Button className="w-full gap-2">
                       <CheckCircle2 className="h-4 w-4" />
-                      Zacat tento plan
+                      Začať tento plán
                     </Button>
                   </div>
                 </>

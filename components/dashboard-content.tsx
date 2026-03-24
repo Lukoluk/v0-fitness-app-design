@@ -26,9 +26,9 @@ const weeklyCalories = [
 ]
 
 const recentWorkouts = [
-  { name: "Push Day - Hrudnik & Triceps", date: "Dnes", duration: "52 min" },
-  { name: "Pull Day - Chrbat & Biceps", date: "Vcera", duration: "48 min" },
-  { name: "Leg Day - Nohy & Zadok", date: "Pred 2 dnami", duration: "55 min" },
+  { name: "Push Day - Hrudník & Triceps", date: "Dnes", duration: "52 min" },
+  { name: "Pull Day - Chrbát & Biceps", date: "Včera", duration: "48 min" },
+  { name: "Leg Day - Nohy & Zadok", date: "Pred 2 dňami", duration: "55 min" },
 ]
 
 export function DashboardContent() {
@@ -40,7 +40,7 @@ export function DashboardContent() {
           Ahoj, Marek
         </h1>
         <p className="text-muted-foreground">
-          Tu je tvoj dnesny prehlad. Pokracuj v skvelej praci!
+          Tu je tvoj dnešný prehľad. Pokračuj v skvelej práci!
         </p>
       </div>
 
@@ -52,12 +52,12 @@ export function DashboardContent() {
               <Flame className="h-6 w-6 text-accent" />
             </div>
             <div>
-              <p className="text-sm text-muted-foreground">Dnesne kalorie</p>
+              <p className="text-sm text-muted-foreground">Dnešné kalórie</p>
               <p className="text-2xl font-bold font-[family-name:var(--font-heading)]">
                 1,850
               </p>
               <p className="text-xs text-muted-foreground">
-                z 2,200 ciel
+                z 2,200 cieľ
               </p>
             </div>
           </CardContent>
@@ -69,12 +69,12 @@ export function DashboardContent() {
               <Dumbbell className="h-6 w-6 text-primary" />
             </div>
             <div>
-              <p className="text-sm text-muted-foreground">Treningy tento tyzden</p>
+              <p className="text-sm text-muted-foreground">Tréningy tento týždeň</p>
               <p className="text-2xl font-bold font-[family-name:var(--font-heading)]">
                 5
               </p>
               <p className="text-xs text-muted-foreground">
-                +2 oproti minulemu
+                +2 oproti minulému
               </p>
             </div>
           </CardContent>
@@ -86,7 +86,7 @@ export function DashboardContent() {
               <TrendingUp className="h-6 w-6 text-chart-3" />
             </div>
             <div>
-              <p className="text-sm text-muted-foreground">Aktualna vaha</p>
+              <p className="text-sm text-muted-foreground">Aktuálna váha</p>
               <p className="text-2xl font-bold font-[family-name:var(--font-heading)]">
                 78.5 kg
               </p>
@@ -103,12 +103,12 @@ export function DashboardContent() {
               <Target className="h-6 w-6 text-chart-5" />
             </div>
             <div>
-              <p className="text-sm text-muted-foreground">Seria treningov</p>
+              <p className="text-sm text-muted-foreground">Séria tréningov</p>
               <p className="text-2xl font-bold font-[family-name:var(--font-heading)]">
                 12 dni
               </p>
               <p className="text-xs text-muted-foreground">
-                Osobny rekord!
+                Osobný rekord!
               </p>
             </div>
           </CardContent>
@@ -118,7 +118,7 @@ export function DashboardContent() {
       {/* Calorie progress */}
       <Card>
         <CardHeader className="pb-3">
-          <CardTitle className="text-base font-medium">Dnesny prijem kalorii</CardTitle>
+          <CardTitle className="text-base font-medium">Dnešný príjem kalórií</CardTitle>
         </CardHeader>
         <CardContent className="flex flex-col gap-3">
           <div className="flex items-center justify-between text-sm">
@@ -148,10 +148,10 @@ export function DashboardContent() {
         <Card>
           <CardHeader className="flex flex-row items-center justify-between pb-2">
             <CardTitle className="text-base font-medium">
-              Tyzdenny prijem kalorii
+              Týždenný príjem kalórií
             </CardTitle>
             <Link href="/kalorie" className="text-xs text-primary hover:underline">
-              Zobrazit vsetko
+              Zobraziť všetko
             </Link>
           </CardHeader>
           <CardContent>
@@ -181,10 +181,10 @@ export function DashboardContent() {
         <Card>
           <CardHeader className="flex flex-row items-center justify-between pb-2">
             <CardTitle className="text-base font-medium">
-              Posledne treningy
+              Posledné tréningy
             </CardTitle>
             <Link href="/treningy" className="text-xs text-primary hover:underline">
-              Zobrazit vsetko
+              Zobraziť všetko
             </Link>
           </CardHeader>
           <CardContent>
@@ -221,19 +221,19 @@ export function DashboardContent() {
         <Link href="/treningy">
           <Button variant="outline" className="h-auto w-full flex-col gap-2 py-5">
             <Plus className="h-5 w-5 text-primary" />
-            <span className="text-sm font-medium">Novy trening</span>
+            <span className="text-sm font-medium">Nový tréning</span>
           </Button>
         </Link>
         <Link href="/kalorie">
           <Button variant="outline" className="h-auto w-full flex-col gap-2 py-5">
             <Flame className="h-5 w-5 text-accent" />
-            <span className="text-sm font-medium">Zapisat jedlo</span>
+            <span className="text-sm font-medium">Zapísať jedlo</span>
           </Button>
         </Link>
         <Link href="/recepty">
           <Button variant="outline" className="h-auto w-full flex-col gap-2 py-5">
             <Target className="h-5 w-5 text-chart-3" />
-            <span className="text-sm font-medium">Prehliadnut recepty</span>
+            <span className="text-sm font-medium">Prehliadnuť recepty</span>
           </Button>
         </Link>
         <Link href="/komunita">

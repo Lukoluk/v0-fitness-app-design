@@ -20,8 +20,8 @@ import { Button } from "@/components/ui/button"
 
 const navItems = [
   { href: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
-  { href: "/treningy", label: "Treningy", icon: Dumbbell },
-  { href: "/kalorie", label: "Kalorie", icon: Flame },
+  { href: "/treningy", label: "Tréningy", icon: Dumbbell },
+  { href: "/kalorie", label: "Kalórie", icon: Flame },
   { href: "/recepty", label: "Recepty", icon: UtensilsCrossed },
   { href: "/komunita", label: "Komunita", icon: Users },
   { href: "/profil", label: "Profil", icon: UserCircle },
@@ -52,9 +52,9 @@ export function AppSidebar() {
         </Avatar>
         <div className="flex flex-col">
           <span className="text-sm font-medium text-sidebar-foreground">
-            Marek Kovac
+            Marek Kováč
           </span>
-          <span className="text-xs text-sidebar-foreground/60">Pokrocily</span>
+          <span className="text-xs text-sidebar-foreground/60">Pokročilý</span>
         </div>
       </div>
 
@@ -93,14 +93,14 @@ export function AppSidebar() {
         >
           <Sun className="h-5 w-5 rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
           <Moon className="absolute h-5 w-5 rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
-          <span>Prepnut temu</span>
+          <span>Prepnúť tému</span>
         </Button>
         <Link
           href="/"
           className="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium text-sidebar-foreground/70 hover:bg-sidebar-accent hover:text-sidebar-foreground transition-colors"
         >
           <LogOut className="h-5 w-5" />
-          Odhlasit sa
+          Odhlásiť sa
         </Link>
       </div>
     </aside>

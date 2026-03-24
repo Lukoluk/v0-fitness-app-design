@@ -50,185 +50,185 @@ import { Checkbox } from "@/components/ui/checkbox"
 import { Label } from "@/components/ui/label"
 import { Separator } from "@/components/ui/separator"
 
-const categories = ["Vsetko", "Ranajky", "Obed", "Vecera", "Snack", "Smoothie"]
+const categories = ["Všetko", "Raňajky", "Obed", "Večera", "Snack", "Smoothie"]
 
 const dietTags = [
-  { id: "high-protein", label: "Vysoky obsah bielkovin", icon: Beef },
-  { id: "low-carb", label: "Nizky obsah sacharidov", icon: Wheat },
-  { id: "low-fat", label: "Nizky obsah tukov", icon: Droplets },
-  { id: "gluten-free", label: "Bezlepkove", icon: Wheat },
-  { id: "quick", label: "Rychle (do 15 min)", icon: Zap },
+  { id: "high-protein", label: "Vysoký obsah bielkovín", icon: Beef },
+  { id: "low-carb", label: "Nízky obsah sacharidov", icon: Wheat },
+  { id: "low-fat", label: "Nízky obsah tukov", icon: Droplets },
+  { id: "gluten-free", label: "Bezlepkové", icon: Wheat },
+  { id: "quick", label: "Rýchle (do 15 min)", icon: Zap },
 ]
 
 const recipes = [
   {
-    name: "Proteinova ovsena kasa",
-    category: "Ranajky",
+    name: "Proteínová ovsená kaša",
+    category: "Raňajky",
     calories: 420,
     protein: 35,
     carbs: 45,
     fat: 12,
     time: "10 min",
-    difficulty: "Jednoduche",
+    difficulty: "Jednoduché",
     tags: ["high-protein", "quick"],
     ingredients: [
-      { name: "Ovsene vlocky", amount: "80g" },
-      { name: "Proteinovy prasok", amount: "30g" },
+      { name: "Ovsené vločky", amount: "80g" },
+      { name: "Proteínový prášok", amount: "30g" },
       { name: "Mlieko", amount: "200ml" },
-      { name: "Banan", amount: "1 ks" },
-      { name: "Med", amount: "1 lyzica" },
+      { name: "Banán", amount: "1 ks" },
+      { name: "Med", amount: "1 lyžica" },
     ],
   },
   {
-    name: "Grileny kuraci steak s ryzou",
+    name: "Grilený kurací steak s ryžou",
     category: "Obed",
     calories: 650,
     protein: 48,
     carbs: 65,
     fat: 15,
     time: "30 min",
-    difficulty: "Stredne",
+    difficulty: "Stredné",
     tags: ["high-protein", "gluten-free"],
     ingredients: [
       { name: "Kuracie prsia", amount: "200g" },
-      { name: "Jasmova ryza", amount: "100g" },
+      { name: "Jazmínová ryža", amount: "100g" },
       { name: "Brokolica", amount: "150g" },
-      { name: "Olivovy olej", amount: "1 lyzica" },
+      { name: "Olivový olej", amount: "1 lyžica" },
     ],
   },
   {
     name: "Losos s grilovanou zeleninou",
-    category: "Vecera",
+    category: "Večera",
     calories: 520,
     protein: 42,
     carbs: 18,
     fat: 28,
     time: "25 min",
-    difficulty: "Stredne",
+    difficulty: "Stredné",
     tags: ["high-protein", "low-carb", "gluten-free"],
     ingredients: [
       { name: "Losos filet", amount: "180g" },
       { name: "Cuketa", amount: "1 ks" },
       { name: "Paprika", amount: "1 ks" },
-      { name: "Olivovy olej", amount: "1 lyzica" },
+      { name: "Olivový olej", amount: "1 lyžica" },
     ],
   },
   {
-    name: "Grecky jogurt s orechmi",
+    name: "Grécky jogurt s orechmi",
     category: "Snack",
     calories: 280,
     protein: 22,
     carbs: 18,
     fat: 16,
     time: "5 min",
-    difficulty: "Jednoduche",
+    difficulty: "Jednoduché",
     tags: ["high-protein", "low-carb", "gluten-free", "quick"],
     ingredients: [
-      { name: "Grecky jogurt", amount: "200g" },
-      { name: "Vlasske orechy", amount: "30g" },
-      { name: "Med", amount: "1 caj. lyzica" },
+      { name: "Grécky jogurt", amount: "200g" },
+      { name: "Vlašské orechy", amount: "30g" },
+      { name: "Med", amount: "1 čaj. lyžica" },
     ],
   },
   {
-    name: "Proteinove palacinky",
-    category: "Ranajky",
+    name: "Proteínové palacinky",
+    category: "Raňajky",
     calories: 380,
     protein: 32,
     carbs: 35,
     fat: 10,
     time: "15 min",
-    difficulty: "Jednoduche",
+    difficulty: "Jednoduché",
     tags: ["high-protein", "low-fat", "quick"],
     ingredients: [
       { name: "Vajcia", amount: "2 ks" },
-      { name: "Ovsena muka", amount: "50g" },
-      { name: "Proteinovy prasok", amount: "25g" },
+      { name: "Ovsená múka", amount: "50g" },
+      { name: "Proteínový prášok", amount: "25g" },
       { name: "Mlieko", amount: "100ml" },
     ],
   },
   {
-    name: "Zeleny smoothie",
+    name: "Zelený smoothie",
     category: "Smoothie",
     calories: 220,
     protein: 8,
     carbs: 35,
     fat: 5,
     time: "5 min",
-    difficulty: "Jednoduche",
+    difficulty: "Jednoduché",
     tags: ["low-fat", "gluten-free", "quick"],
     ingredients: [
-      { name: "Spenat", amount: "50g" },
-      { name: "Banan", amount: "1 ks" },
+      { name: "Špenát", amount: "50g" },
+      { name: "Banán", amount: "1 ks" },
       { name: "Jablko", amount: "1 ks" },
       { name: "Voda", amount: "200ml" },
     ],
   },
   {
-    name: "Tuniakovy salat",
+    name: "Tuniakový šalát",
     category: "Obed",
     calories: 350,
     protein: 35,
     carbs: 12,
     fat: 18,
     time: "10 min",
-    difficulty: "Jednoduche",
+    difficulty: "Jednoduché",
     tags: ["high-protein", "low-carb", "gluten-free", "quick"],
     ingredients: [
       { name: "Tuniak v konzerve", amount: "150g" },
-      { name: "Mieany salat", amount: "100g" },
-      { name: "Rajciny", amount: "2 ks" },
-      { name: "Olivovy olej", amount: "1 lyzica" },
+      { name: "Miešaný šalát", amount: "100g" },
+      { name: "Rajčiny", amount: "2 ks" },
+      { name: "Olivový olej", amount: "1 lyžica" },
     ],
   },
   {
-    name: "Vajickovy wrap",
-    category: "Ranajky",
+    name: "Vajíčkový wrap",
+    category: "Raňajky",
     calories: 320,
     protein: 18,
     carbs: 28,
     fat: 14,
     time: "10 min",
-    difficulty: "Jednoduche",
+    difficulty: "Jednoduché",
     tags: ["quick"],
     ingredients: [
       { name: "Tortilla", amount: "1 ks" },
       { name: "Vajcia", amount: "2 ks" },
-      { name: "Sunka", amount: "50g" },
+      { name: "Šunka", amount: "50g" },
       { name: "Syr", amount: "30g" },
     ],
   },
   {
-    name: "Quinoa salat s avokadovym dressingom",
+    name: "Quinoa šalát s avokádovým dresingom",
     category: "Obed",
     calories: 480,
     protein: 14,
     carbs: 52,
     fat: 24,
     time: "20 min",
-    difficulty: "Stredne",
+    difficulty: "Stredné",
     tags: ["gluten-free"],
     ingredients: [
       { name: "Quinoa", amount: "100g" },
-      { name: "Avokado", amount: "1 ks" },
-      { name: "Cervenà fazula", amount: "100g" },
-      { name: "Rajciny", amount: "100g" },
+      { name: "Avokádo", amount: "1 ks" },
+      { name: "Červená fazuľa", amount: "100g" },
+      { name: "Rajčiny", amount: "100g" },
     ],
   },
   {
-    name: "Kuraci salat s cottage cheese",
-    category: "Vecera",
+    name: "Kurací šalát s cottage cheese",
+    category: "Večera",
     calories: 380,
     protein: 45,
     carbs: 8,
     fat: 18,
     time: "15 min",
-    difficulty: "Jednoduche",
+    difficulty: "Jednoduché",
     tags: ["high-protein", "low-carb", "gluten-free", "quick"],
     ingredients: [
       { name: "Kuracie prsia", amount: "150g" },
       { name: "Cottage cheese", amount: "150g" },
       { name: "Uhorka", amount: "1 ks" },
-      { name: "Olivovy olej", amount: "1 lyzica" },
+      { name: "Olivový olej", amount: "1 lyžica" },
     ],
   },
 ]
@@ -255,7 +255,7 @@ const defaultFilters: FilterState = {
 }
 
 export function RecipesContent() {
-  const [selectedCategory, setSelectedCategory] = useState("Vsetko")
+  const [selectedCategory, setSelectedCategory] = useState("Všetko")
   const [search, setSearch] = useState("")
   const [sortBy, setSortBy] = useState<SortField>("name")
   const [sortDirection, setSortDirection] = useState<SortDirection>("asc")
@@ -274,7 +274,7 @@ export function RecipesContent() {
 
   const filtered = recipes
     .filter((r) => {
-      const matchCat = selectedCategory === "Vsetko" || r.category === selectedCategory
+      const matchCat = selectedCategory === "Všetko" || r.category === selectedCategory
       const matchSearch = r.name.toLowerCase().includes(search.toLowerCase())
       const matchCalories = r.calories >= filters.caloriesRange[0] && r.calories <= filters.caloriesRange[1]
       const matchProtein = r.protein >= filters.proteinRange[0] && r.protein <= filters.proteinRange[1]
@@ -341,7 +341,7 @@ export function RecipesContent() {
           Recepty
         </h1>
         <p className="text-muted-foreground">
-          Zdravé recepty s detailnymi informaciami o kaloriach a ingredienciach.
+          Zdravé recepty s detailnými informáciami o kalóriách a ingredienciách.
         </p>
       </div>
 
@@ -350,7 +350,7 @@ export function RecipesContent() {
         <div className="relative flex-1">
           <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
           <Input
-            placeholder="Hladat recepty..."
+            placeholder="Hľadať recepty..."
             className="pl-9"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
@@ -376,7 +376,7 @@ export function RecipesContent() {
                 Filtre receptov
               </SheetTitle>
               <SheetDescription>
-                Upravte filtre pre zobrazenie receptov podla vasich preferencii.
+                Upravte filtre pre zobrazenie receptov podľa vašich preferencií.
               </SheetDescription>
             </SheetHeader>
 
@@ -477,7 +477,7 @@ export function RecipesContent() {
 
               {/* Diet Tags */}
               <div className="flex flex-col gap-3">
-                <Label>Specialne diety a oznacenia</Label>
+                <Label>Špeciálne diéty a označenia</Label>
                 <div className="flex flex-col gap-2">
                   {dietTags.map((tag) => {
                     const Icon = tag.icon
@@ -504,11 +504,11 @@ export function RecipesContent() {
 
             <SheetFooter className="flex-row gap-2">
               <Button variant="outline" onClick={handleResetFilters} className="flex-1">
-                Resetovat
+                Resetovať
               </Button>
               <SheetClose asChild>
                 <Button onClick={handleApplyFilters} className="flex-1">
-                  Aplikovat filtre
+                  Aplikovať filtre
                 </Button>
               </SheetClose>
             </SheetFooter>
@@ -523,12 +523,12 @@ export function RecipesContent() {
               <SelectValue />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="name">Podla nazvu</SelectItem>
-              <SelectItem value="calories">Podla kalorii</SelectItem>
-              <SelectItem value="protein">Podla bielkovin</SelectItem>
-              <SelectItem value="carbs">Podla sacharidov</SelectItem>
-              <SelectItem value="fat">Podla tukov</SelectItem>
-              <SelectItem value="time">Podla casu</SelectItem>
+              <SelectItem value="name">Podľa názvu</SelectItem>
+              <SelectItem value="calories">Podľa kalórií</SelectItem>
+              <SelectItem value="protein">Podľa bielkovín</SelectItem>
+              <SelectItem value="carbs">Podľa sacharidov</SelectItem>
+              <SelectItem value="fat">Podľa tukov</SelectItem>
+              <SelectItem value="time">Podľa času</SelectItem>
             </SelectContent>
           </Select>
           <Button
@@ -549,7 +549,7 @@ export function RecipesContent() {
       {/* Active Filters Display */}
       {activeFilterCount > 0 && (
         <div className="flex flex-wrap items-center gap-2">
-          <span className="text-sm text-muted-foreground">Aktivne filtre:</span>
+          <span className="text-sm text-muted-foreground">Aktívne filtre:</span>
           {(filters.caloriesRange[0] > 0 || filters.caloriesRange[1] < 800) && (
             <Badge variant="secondary" className="gap-1">
               <Flame className="h-3 w-3" />
@@ -589,7 +589,7 @@ export function RecipesContent() {
             className="h-6 gap-1 px-2 text-xs"
           >
             <X className="h-3 w-3" />
-            Zrusit vsetky
+            Zrušiť všetky
           </Button>
         </div>
       )}
@@ -611,10 +611,10 @@ export function RecipesContent() {
       {/* Results Count */}
       <div className="flex items-center justify-between">
         <p className="text-sm text-muted-foreground">
-          Najdených <span className="font-medium text-foreground">{filtered.length}</span> receptov
+          Nájdených <span className="font-medium text-foreground">{filtered.length}</span> receptov
         </p>
         <p className="text-sm text-muted-foreground">
-          Zoradene: {sortDirection === "asc" ? "vzostupne" : "zostupne"}
+          Zoradené: {sortDirection === "asc" ? "vzostupne" : "zostupne"}
         </p>
       </div>
 
@@ -641,13 +641,13 @@ export function RecipesContent() {
               <Search className="h-6 w-6 text-muted-foreground" />
             </div>
             <div>
-              <h3 className="font-semibold">Ziadne recepty</h3>
+              <h3 className="font-semibold">Žiadne recepty</h3>
               <p className="text-sm text-muted-foreground">
-                Pre zadane kriteria neboli najdene ziadne recepty.
+                Pre zadané kritériá neboli nájdené žiadne recepty.
               </p>
             </div>
             <Button variant="outline" onClick={handleClearAllFilters}>
-              Zrusit filtre
+              Zrušiť filtre
             </Button>
           </CardContent>
         </Card>

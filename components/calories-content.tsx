@@ -23,10 +23,10 @@ import {
 } from "recharts"
 
 const todayMeals = [
-  { time: "07:30", name: "Ovsena kasa s ovocim", calories: 420, protein: 15, carbs: 60, fat: 12 },
-  { time: "10:00", name: "Proteinovy kokteil", calories: 280, protein: 35, carbs: 15, fat: 8 },
-  { time: "12:30", name: "Grileny kuraci steak s ryzou", calories: 650, protein: 45, carbs: 70, fat: 15 },
-  { time: "15:30", name: "Grecky jogurt s orechmi", calories: 220, protein: 18, carbs: 12, fat: 14 },
+  { time: "07:30", name: "Ovsená kaša s ovocím", calories: 420, protein: 15, carbs: 60, fat: 12 },
+  { time: "10:00", name: "Proteínový kokteil", calories: 280, protein: 35, carbs: 15, fat: 8 },
+  { time: "12:30", name: "Grilený kurací steak s ryžou", calories: 650, protein: 45, carbs: 70, fat: 15 },
+  { time: "15:30", name: "Grécky jogurt s orechmi", calories: 220, protein: 18, carbs: 12, fat: 14 },
   { time: "18:30", name: "Losos s brokolicou", calories: 480, protein: 38, carbs: 20, fat: 22 },
 ]
 
@@ -60,15 +60,15 @@ export function CaloriesContent() {
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <h1 className="text-2xl font-bold tracking-tight font-[family-name:var(--font-heading)] md:text-3xl">
-            Kalorie
+            Kalórie
           </h1>
           <p className="text-muted-foreground">
-            Sleduj svoj denný prijem a dodrzuj svoje ciele.
+            Sleduj svoj denný príjem a dodržuj svoje ciele.
           </p>
         </div>
         <Button className="gap-2">
           <Plus className="h-4 w-4" />
-          Pridat jedlo
+          Pridať jedlo
         </Button>
       </div>
 
@@ -80,7 +80,7 @@ export function CaloriesContent() {
               <Flame className="h-6 w-6 text-accent" />
             </div>
             <div>
-              <p className="text-sm text-muted-foreground">Dnesne kalorie</p>
+              <p className="text-sm text-muted-foreground">Dnešné kalórie</p>
               <p className="text-2xl font-bold font-[family-name:var(--font-heading)]">
                 {totalToday.toLocaleString()}
               </p>
@@ -132,7 +132,7 @@ export function CaloriesContent() {
       <Card>
         <CardContent className="flex flex-col gap-3 p-5">
           <div className="flex items-center justify-between text-sm">
-            <span className="font-medium">Dnesny ciel</span>
+            <span className="font-medium">Dnešný cieľ</span>
             <span className="text-muted-foreground">
               {totalToday.toLocaleString()} / {target.toLocaleString()} kcal
             </span>
@@ -140,17 +140,17 @@ export function CaloriesContent() {
           <Progress value={Math.min(percentage, 100)} className="h-3" />
           <p className="text-xs text-muted-foreground">
             {percentage >= 100
-              ? "Ciel splneny!"
-              : `Este ${(target - totalToday).toLocaleString()} kcal do splnenia ciela`}
+              ? "Cieľ splnený!"
+              : `Ešte ${(target - totalToday).toLocaleString()} kcal do splnenia cieľa`}
           </p>
         </CardContent>
       </Card>
 
       <Tabs defaultValue="dnes" className="flex flex-col gap-4">
         <TabsList className="w-fit">
-          <TabsTrigger value="dnes">Dnesne jedla</TabsTrigger>
-          <TabsTrigger value="tyzden">Tyzdenny prehlad</TabsTrigger>
-          <TabsTrigger value="mesiac">Mesacny priemer</TabsTrigger>
+          <TabsTrigger value="dnes">Dnešné jedlá</TabsTrigger>
+          <TabsTrigger value="tyzden">Týždenný prehľad</TabsTrigger>
+          <TabsTrigger value="mesiac">Mesačný priemer</TabsTrigger>
         </TabsList>
 
         <TabsContent value="dnes" className="flex flex-col gap-3">
@@ -184,7 +184,7 @@ export function CaloriesContent() {
           <Card>
             <CardHeader>
               <CardTitle className="text-base font-medium">
-                Tyzdenny prijem kalorii
+                Týždenný príjem kalórií
               </CardTitle>
             </CardHeader>
             <CardContent>
@@ -216,7 +216,7 @@ export function CaloriesContent() {
           <Card>
             <CardHeader>
               <CardTitle className="text-base font-medium">
-                Mesacny priemerny prijem
+                Mesačný priemerný príjem
               </CardTitle>
             </CardHeader>
             <CardContent>
@@ -237,7 +237,7 @@ export function CaloriesContent() {
                     dataKey="avg"
                     stroke="oklch(0.70 0.18 50)"
                     strokeWidth={2}
-                    name="Priemerny prijem"
+                    name="Priemerný príjem"
                   />
                 </LineChart>
               </ResponsiveContainer>
